@@ -1,0 +1,70 @@
+@import "./partial/variable";
+@import "./partial/mapping";
+@import "./partial/mixin";
+@import "./partial/placeholder";
+// general classes
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.margin-auto {
+  margin: 0 auto;
+}
+.row {
+  @extend %mainContainer;
+  justify-content: space-between;
+  gap: 50px;
+}
+h3 {
+  @include fonts(25px, 500);
+}
+p {
+  @include fonts(16px, 400);
+  margin: 10px 0;
+}
+a {
+  color: $white_color;
+  text-decoration: none;
+  @include fonts(20px, 400);
+}
+button {
+  padding: 10px 12px;
+  @include fonts(18px, 400);
+}
+img {
+  width: 100%;
+  height: 200px;
+}
+nav {
+  background-color: $blue_color;
+  color: $white_color;
+  padding: 10px 0;
+
+  ul {
+    @extend %mainContainer;
+    list-style: none;
+    li {
+      a {
+        @include fonts(16px, 400);
+        padding: 6px;
+      }
+    }
+  }
+}
+
+.hero {
+  padding: 60px 0;
+.row{
+    justify-content: space-between;
+      .card {
+    border-radius: $border_radius;
+    overflow: hidden;
+    border: $border_style;
+    .card_content {
+      padding: 8px;
+    }
+  }
+}
+
+}

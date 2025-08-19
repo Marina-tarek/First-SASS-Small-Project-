@@ -1,0 +1,25 @@
+// mapping loop
+$button_themes : ('blue':#2F55C4,'orange':#FCBB2D,'green':#0F8652,'pink':#E73C7A);
+@each $theme-name, $theme-color in $button_themes{
+.btn_#{$theme-name}{
+    background-color: $theme-color;
+    color: $white_color;
+border: $border_style;
+border-radius: $border_radius;
+
+}
+}
+// $Widths:25,33,50,70;
+// @each $w in $Widths{
+//     .w-#{$w}{
+//         width: #{$w}+"%";
+//     }
+// }
+@for $A from 25 through 100{
+    @if $A==25 or $A==45 or $A==50 or $A==75{
+        .w-#{$A}{
+                 width:#{$A}+"%";
+            // width: $A%;
+        }
+    }
+}
